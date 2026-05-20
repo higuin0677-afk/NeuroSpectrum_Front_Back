@@ -1,0 +1,325 @@
+/* ===== RESET & BASE ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #1a6ee8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== PAGE LAYOUT ===== */
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  width: 100%;
+  max-width: 960px;
+  padding: 40px 24px;
+}
+
+/* ===== LEFT SIDE ===== */
+.left {
+  flex: 1;
+  color: #fff;
+  max-width: 400px;
+}
+
+.hero-text h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.2;
+  border: 3px solid #e040fb;
+  display: inline-block;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  background: rgba(224, 64, 251, 0.08);
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.92);
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* Feature list */
+.features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.features .icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+/* ===== RIGHT SIDE – CARD ===== */
+.right {
+  flex-shrink: 0;
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 32px 32px 28px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.18);
+}
+
+/* LOGO */
+.logo-wrap {
+  width: 200px;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.card-subtitle {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ===== FORM GROUPS ===== */
+.form-group {
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #dde3ee;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: 'Nunito', sans-serif;
+  color: #333;
+  outline: none;
+  transition: border-color 0.2s;
+  background: #fafbff;
+}
+
+.form-group input:focus {
+  border-color: #1a6ee8;
+  background: #fff;
+}
+
+.form-group input::placeholder {
+  color: #aab2c3;
+}
+
+/* Password toggle */
+.password-group {
+  position: relative;
+}
+
+.password-group input {
+  padding-right: 44px;
+}
+
+.toggle-pw {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #888;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.toggle-pw svg {
+  width: 20px;
+  height: 20px;
+}
+
+.toggle-pw:hover {
+  color: #1a6ee8;
+}
+
+/* Remember me */
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #444;
+  cursor: pointer;
+  align-self: flex-start;
+  margin-bottom: 16px;
+  user-select: none;
+}
+
+.remember input[type="checkbox"] {
+  display: none;
+}
+
+.check-box {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #bbbfc9;
+  border-radius: 3px;
+  display: inline-block;
+  flex-shrink: 0;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.remember input[type="checkbox"]:checked + .check-box {
+  background: #1a6ee8;
+  border-color: #1a6ee8;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6l3 3 5-5' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ===== BUTTONS ===== */
+.btn-entrar {
+  width: 100%;
+  padding: 13px;
+  background: #1a6ee8;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: 'Nunito', sans-serif;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  margin-bottom: 14px;
+}
+
+.btn-entrar:hover {
+  background: #155cc0;
+}
+
+.btn-entrar:active {
+  transform: scale(0.98);
+}
+
+/* Forgot password */
+.link-forgot {
+  font-size: 0.85rem;
+  color: #1a6ee8;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 10px;
+  transition: color 0.2s;
+}
+
+.link-forgot:hover {
+  color: #155cc0;
+  text-decoration: underline;
+}
+
+.no-account {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.btn-cadastro {
+  width: 100%;
+  padding: 11px;
+  background: transparent;
+  color: #1a6ee8;
+  font-size: 0.9rem;
+  font-weight: 700;
+  font-family: 'Nunito', sans-serif;
+  border: 1.5px solid #1a6ee8;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-cadastro:hover {
+  background: #1a6ee8;
+  color: #fff;
+}
+
+/* ===== SHAKE ANIMATION ===== */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%       { transform: translateX(-8px); }
+  40%       { transform: translateX(8px); }
+  60%       { transform: translateX(-6px); }
+  80%       { transform: translateX(6px); }
+}
+
+.shake {
+  animation: shake 0.4s ease;
+}
+
+.field-error {
+  border-color: #e53935 !important;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 720px) {
+  .page {
+    flex-direction: column;
+    gap: 32px;
+    padding: 30px 16px;
+  }
+
+  .left {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 1.6rem;
+  }
+
+  .features li {
+    justify-content: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 360px;
+  }
+}
